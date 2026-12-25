@@ -1,0 +1,15 @@
+{
+  "followers": 1,
+  "following": true,
+  "reports": [],
+  "posts": [
+    {
+      "id": 1,
+      "type": "reel",
+      "title": "IniDeals Launch Reel",
+      "likes": 0,
+      "shares": 0,
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+node_modules/
+uploads/
+feed-data.bak.json
+.env
