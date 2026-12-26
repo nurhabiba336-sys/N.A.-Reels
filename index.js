@@ -66,6 +66,32 @@ function sendJson(res, status, obj) {
 
 const server = http.createServer((req, res) => {
   const cleanUrl = (req.url || "/").split("?")[0];
+    if (cleanUrl === "/manifest.json") {
+    const manifest = {
+      name: "N.A.-Reels",
+      short_name: "N.A.-Reels",
+      description: "Upload and watch reels, videos, and photos.",
+      start_url: "/",
+      display: "standalone",
+      background_color: "#000000",
+      theme_color: "#000000",
+      icons: [
+        {
+          src: "/logo.png",
+          sizes: "192x192",
+          type: "image/png"
+        },
+        {
+          src: "/logo.png",
+          sizes: "512x512",
+          type: "image/png"
+        }
+      ]
+    };
+    res.writeHead(200, { "Content-Type": "application/manifest+json" });
+    return res.end(JSON.stringify(manifest));
+  }
+
 
   if (cleanUrl === "/logo.png") {
     if (!fs.existsSync(logoPath)) {
