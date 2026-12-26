@@ -2,7 +2,7 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const rootDir = __dirname;
 const logoPath = path.join(rootDir, "assets", "logo.png");
 const uploadsDir = path.join(rootDir, "uploads");
@@ -364,6 +364,6 @@ const server = http.createServer((req, res) => {
   `);
 });
 
-server.listen(PORT, "127.0.0.1", () => {
+server.listen(PORT, "0.0.0.0", () => {
   console.log("IniDeals server running at http://127.0.0.1:" + PORT);
 });
