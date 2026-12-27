@@ -1,14 +1,21 @@
+
 {
-  "name": "na-reels",
+  "name": "n.a.-reels",
   "version": "1.0.0",
-  "description": "",
+  "description": "N.A. Reels - Upload, watch and share reels, videos and photos.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "n.a. reels",
+    "reels",
+    "short-videos",
+    "video-sharing",
+    "social-media"
+  ],
+  "author": "N.A. Reels",
   "license": "ISC",
   "type": "commonjs"
 }
+
